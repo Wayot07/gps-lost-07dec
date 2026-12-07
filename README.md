@@ -8,7 +8,7 @@ Entry for the [The GPS Has No Idea Where You Are](https://make.fun/bounty/u-cris
 
 ## The line
 
-> You have arrived at your destination. It is a field. I have never been prouder of us.
+> You have arrived at your destination: a field. I have never been prouder of us.
 
 ## Run
 

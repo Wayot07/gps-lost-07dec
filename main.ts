@@ -5,7 +5,13 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "You have arrived at your destination. It is a field. I have never been prouder of us.";
+  "You have arrived at your destination: a field. I have never been prouder of us.";
+
+// Second pass: the gate is 1-200 chars, so refuse to write a line that cannot pass it.
+if (LINE.length < 1 || LINE.length > 200) {
+  console.error(`entry line is ${LINE.length} chars, outside the 1-200 gate`);
+  process.exit(1);
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (!outDir) {
